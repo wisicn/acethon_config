@@ -77,6 +77,9 @@ alias gitpushall='git push origin master:master'
 alias brewup='brew update; brew upgrade; brew cleanup'
 alias python='/opt/homebrew/bin/python3'
 alias pip='/opt/homebrew/bin/pip3'
+alias python3='/opt/homebrew/bin/python3'
+alias pip3='/opt/homebrew/bin/pip3'
+alias curl='/opt/homebrew/opt/curl/bin/curl'
 
 # Not finished, some important things to do:
 #
