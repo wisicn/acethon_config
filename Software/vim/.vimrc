@@ -1,11 +1,9 @@
 set incsearch
 set hlsearch
 set ignorecase smartcase
-syntax enable
+"syntax enable
 filetype plugin on
 set background=dark
-":colorscheme torte
-colorscheme default
 
 set ruler               " show the cursor position all the time
 
@@ -19,3 +17,7 @@ if has("autocmd")
   \   exe "normal g'\"" |
   \ endif
 endif
+
+syntax enable
+colorscheme catppuccin_mocha
+
